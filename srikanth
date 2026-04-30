@@ -1,1 +1,28 @@
+<<<<<<< HEAD
 first line
+=======
+pipeline {
+    agent any // Instructs Jenkins to run the pipeline on any available agent
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building the application...' // Replaced 'sh' with 'echo' for a simple, universal example
+                // Add actual build steps here (e.g., 'sh "make build"' or 'bat "msbuild"')
+            }
+        }
+        stage('Test') {
+            steps {
+                echo 'Running tests...'
+                // Add actual test steps here (e.g., 'sh "./jenkins/scripts/test.sh"')
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'Deploying the application...'
+                // Add actual deployment steps here
+            }
+        }
+    }
+}
+>>>>>>> 2fbb12a (dev branch srikanth file edit)
